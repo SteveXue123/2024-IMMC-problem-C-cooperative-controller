@@ -2,7 +2,8 @@
 > 2024上海地区数学建模联校活动 C题 | Team Control Number: IMMC24454960
 > 竞赛论文因篇幅行数限制，完整源码无法放入附录，全部仿真与AI玩家代码开源在此仓库。
 
-[![Python 3.12](https://img.shields.io/badge/python-3.12‑blue.svg)](https://www.python.org/downloads/release/python‑3120/)
+[![Python 3.12](https://img.shields.io/badge/Python‑3.12‑3776AB?logo=python&logoColor=ffdd54)](https://www.python.org/downloads/release/python-3120/)
+
 > 参赛题目：C题 控制论合作者
 > 参赛队伍：上外附属外国语学校松江云间中学
 > 组员：翟子墨、胡宸睿、张赣（薛曜奇）
